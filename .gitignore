@@ -1,0 +1,16 @@
+﻿# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Outputs (DON'T commit - too large!)
+*.txt
+out/
+out_augmented/
+*.bin
+*.pt
+*.pth
+
+# Part 2
+part-2-code/results/
+part-2-code/records/
